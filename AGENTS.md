@@ -111,8 +111,12 @@ ID Tyler named. Update that item's status and append
   implemented. Domain `velu.us`, path with no trailing slash, action `url`,
   target the canonical URL. Record the old URL, the new URL, the linking
   domains, and the live result.
-- A valuable guide or template with no live equivalent is a restoration
-  recommendation. Do not send it to the homepage.
+- On November 28, 2026 Tyler set the content rule: do not restore old
+  resource guides that drew DIYers and other accountants who did not book
+  discovery calls. Future pages target buyer-intent keywords, and every page
+  carries a discovery-call CTA. A dead guide URL 301s to the most relevant
+  live service page. Do not send it to the homepage. Do not ask publishers to
+  point at a guide that is not being restored.
 - Do not add a redirect for `/wp-content/uploads/`. On November 25, 2026 those
   rules were stored and the URLs still returned 404. Delete a rule that does
   not change the response.
