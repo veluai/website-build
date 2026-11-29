@@ -76,7 +76,9 @@ GoHighLevel entry notes are in
 - This README is the only extra README in the repository.
 - A velu.us URL that has inbound links and returns 404 gets a 301 to the most
   relevant live page, recorded in the broken-target inventory and the log.
-- A valuable guide with no live equivalent is a recommendation to restore it.
-  Do not send it to the homepage.
+- A dead guide or template 301s to the most relevant live service page. Do
+  not restore DIY resource content, and do not send it to the homepage.
+  Future pages target buyer-intent keywords and carry a discovery-call CTA.
+  The rule is in the playbook.
 - `/wp-content/uploads/` paths cannot be redirected in GoHighLevel. See the
   playbook.
