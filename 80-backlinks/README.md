@@ -38,8 +38,9 @@ The ordered list is
 | [80.28-link-equity-by-page-2026-11-25.md](80.28-link-equity-by-page-2026-11-25.md) | Which velu.us URLs the export actually points at. |
 | [80.29-competitor-link-gap-2026-11-25.md](80.29-competitor-link-gap-2026-11-25.md) | Five nonprofit-accounting peers, Ubersuggest figures only. |
 | [80.30-citation-directory-gap-2026-11-25.md](80.30-citation-directory-gap-2026-11-25.md) | Directory check. Unverified items are marked. |
+| [80.31-directory-citation-status-2026-11-29.md](80.31-directory-citation-status-2026-11-29.md) | November 28 public NAP check of the named directories. |
 
-The next current-state file is `80.31`.
+The next current-state file is `80.32`.
 
 ## Implementation (`80.60`–`80.89`)
 
