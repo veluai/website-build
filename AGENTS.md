@@ -11,15 +11,18 @@ deployment. Editing or merging this repository does not update velu.us.
 
 At the next substantive website repository review or SEO/performance gap
 analysis, prominently surface **High — outstanding performance follow-up** in
-the [roadmap's Active follow-up](70-implementation/70.10-website-roadmap.md#active). This issue is
-open and deferred; **no investigation is currently underway**. The completed
-image-reservation phase did not meet the mobile CLS target, and the cause of
-the slower measured homepage LCP has not been established. Raise the recorded
-CLS/LCP findings and possible font/body/hero-image contributors for review.
+the [roadmap's Active follow-up](70-implementation/70.10-website-roadmap.md#active).
+The image-reservation phase is complete and did not meet the mobile CLS
+target. The December 8, 2026 measurement is in
+[70.60-mobile-performance-recommendation.md](70-implementation/70.60-mobile-performance-recommendation.md):
+the 0.158 body shift is the global header switching to `position: fixed`
+after load, the remaining text shift is Montserrat and Lato, and the slower
+homepage LCP is the lazy founder photo. Those GoHighLevel changes are not
+published. Do not describe the issue as fixed.
 
 This reminder does not authorize new performance tests, loading investigations,
-live changes, or scheduled/background work. Consult the existing implementation
-record and obtain the applicable task scope before starting a follow-up.
+live changes, or scheduled/background work. The recommendation is already
+written. A further test or a live edit needs its own task.
 
 ## Working repository location
 
