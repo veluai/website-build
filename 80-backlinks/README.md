@@ -47,10 +47,10 @@ The next current-state file is `80.32`.
 | File | What it is |
 | --- | --- |
 | [80.60-recommendation-backlog.md](80.60-recommendation-backlog.md) | Priority order and status. |
-| [80.61](80.61-bl-01-repair-bill-profile-links.md) through [80.67](80.67-bl-07-optional-template-restoration.md) | One open recommendation each. |
+| [80.61](80.61-bl-01-repair-bill-profile-links.md) through [80.68](80.68-bl-08-high-authority-directory-profiles.md) | One recommendation each. |
 | [80.80-implementation-log.md](80.80-implementation-log.md) | Completed work, including the two live 301s. |
 
-The next recommendation file is `80.68`.
+The next recommendation file is `80.69`.
 
 ## June 29, 2026 audit
 
